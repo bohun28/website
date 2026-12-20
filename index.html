@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<head>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300italic,700,700italic">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/milligram/1.4.1/milligram.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>My favorites movies to watch</h1>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <div class="row">
+                <div class="column">
+                    <h4><i class="fa-solid fa-film"></i> Titles</h4>
+                    <ul id="movieList">
+                        <li><input type="checkbox"> The Matrix, 1999, Kenau Reeves, Laurence Fishburne</li>
+                        <li><input type="checkbox"> Indiana Jones, 1989, Harrison Ford, Sean Connery</li>
+                        <li><input type="checkbox"> Casino Royal, 2006, Daniel Craig, Eva Green</li>
+                    </ul>
+                    <button type="button" onclick="DeleteMovie()"> <i class="fa-solid fa-trash"></i> Delete Selected</button><br><br>
+                </div>
+                <div class="column">
+                    <h4> <i class="fa-solid fa-file-circle-plus"></i> Add movie</h4>
+                    <form>
+                        <div>Title: <input type="text" id="IDtitle" name="title"></div>
+                        <div>Year: <input type="text" id="IDyear" name="year"></div>
+                        <div>Actors: <input type="text" id="IDactors" name="actors"><br><br></div>
+                        <button type="button" onclick="AddMovie()"><i class="fa-solid fa-circle-plus"></i> Add</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            <p>&copy My Movie Database. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
